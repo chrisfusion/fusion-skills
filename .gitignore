@@ -1,0 +1,22 @@
+# Build artifacts
+build/
+dist/
+*.skill
+*-workspace/
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Vim
+*.swp
+*.swo
+.*.sw?
